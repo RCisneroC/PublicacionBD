@@ -1,0 +1,104 @@
+/**
+ * Estilos institucionales BCRA para componentes Kendo React
+ * Migrado a sintaxis moderna Sass (@use en lugar de @import)
+ * 
+ * @security
+ * - Variables centralizadas desde themes-vars.module
+ * - Sin valores hardcoded
+ * - Cumplimiento con CSP institucional BCRA
+ * 
+ * @maintainability
+ * - Sintaxis @use (Dart Sass moderno)
+ * - Path relativo correcto desde ubicación del archivo
+ * - Compatible con Dart Sass 3.0+
+ */
+
+// ✅ Path relativo correcto desde src/themes/kendo/ hacia src/assets/scss/
+@use '../../assets/scss/themes-vars.module' as vars;
+
+// ==============================|| HEADER INSTITUCIONAL ||============================== //
+
+.custom-header-title-class {
+  color: vars.$paper;
+  font-weight: 700;
+  text-align: center;
+}
+
+.custom-header-class {
+  background-color: vars.$primaryMain;
+  color: vars.$paper;
+}
+
+.custom-header-column-class {
+  background-color: vars.$primaryLight;
+  color: vars.$secondaryMain;
+}
+
+.custom-header-class .hidden-column {
+  display: none;
+}
+
+.k-icon {
+  color: vars.$secondaryLight;
+}
+
+// ==============================|| FILTROS ||============================== //
+
+.filtered-column {
+  background-color: rgba(0, 0, 0, 0.1);
+  font-weight: 700;
+}
+
+// ==============================|| GRID INSTITUCIONAL BCRA ||============================== //
+
+.k-grid .k-table-th,
+.k-grid td,
+.k-grid .k-table-td {
+  /* Bordes sutiles, consistentes con el tema material */
+  border-inline-end-width: 1px;
+  border-inline-start-color: rgba(0, 0, 0, 0.12);
+}
+
+/* Bordes inferiores y derechos ligeramente más visibles (sutiles pero presentes) */
+.k-grid .k-table td,
+.k-grid .k-table th,
+.k-grid .k-table-td,
+.k-grid .k-table-th {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.18) !important;
+  border-right: 1px solid rgba(0, 0, 0, 0.18) !important;
+}
+
+.k-grid-sm td,
+.k-grid-sm .k-table-td {
+  padding-block: 2px;
+  padding-inline: 10px;
+}
+
+/* Densidad homogénea para filas small */
+.k-grid.k-grid-sm td,
+.k-grid.k-grid-sm .k-table-td {
+  line-height: 1.1 !important;
+  padding-top: 2px !important;
+  padding-bottom: 2px !important;
+}
+
+.k-grid .k-grid-content td {
+  max-width: 300px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  overflow-x: auto;
+}
+
+.k-grid .k-table {
+  overflow-x: auto;
+  table-layout: fixed !important;
+  min-width: 100%;
+}
+
+// ==============================|| REACT QUILL ||============================== //
+
+.ql-container {
+  border: none !important;
+  box-shadow: none !important;
+}

@@ -1,0 +1,6 @@
+@PublicacionBD.Api_HostAddress = http://localhost:5102
+
+GET {{PublicacionBD.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

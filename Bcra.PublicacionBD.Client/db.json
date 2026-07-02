@@ -1,0 +1,22 @@
+{
+  "temas": [
+    {
+      "cdTema": 3,
+      "txNombre": "Tasas de Interés",
+      "txCodigoJel": "BCRA-03",
+      "inActivo": true
+    },
+    {
+      "txNombre": "nueva prueba",
+      "txCodigoJel": "dada2",
+      "inActivo": true,
+      "cdTema": 6
+    },
+    {
+      "txNombre": "console ",
+      "txCodigoJel": "qeqe",
+      "inActivo": true,
+      "cdTema": 7
+    }
+  ]
+}

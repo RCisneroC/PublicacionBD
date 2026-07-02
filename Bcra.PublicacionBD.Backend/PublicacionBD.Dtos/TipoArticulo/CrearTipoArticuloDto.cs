@@ -1,0 +1,15 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace PublicacionBD.Dtos.TipoArticulo;
+
+public class CrearTipoArticuloDto
+{
+    [Required(ErrorMessage = "El nombre es obligatorio")]
+    [StringLength(100, ErrorMessage = "El nombre no puede exceder los 100 caracteres")]
+    public string TxNombre { get; set; } = string.Empty;
+
+    [StringLength(500, ErrorMessage = "La descripción no puede exceder los 500 caracteres")]
+    public string? TxDescripcion { get; set; }
+
+    public bool InActivo { get; set; } = true;
+}
